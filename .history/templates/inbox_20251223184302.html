@@ -1,0 +1,10 @@
+<h2>Inbox</h2>
+
+{% for e in emails %}
+<p>
+<b>{{ e.subject }}</b><br>
+{{ e.content }}<br>
+Status: <b>{{ e.status }}</b> ({{ e.score }})
+</p>
+<hr>
+{% endfor %}

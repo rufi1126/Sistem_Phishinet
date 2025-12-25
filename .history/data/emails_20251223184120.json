@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "from": "support@bank-secure.com",
+    "subject": "Verifikasi Akun",
+    "content": "Klik link ini untuk verifikasi akun anda"
+  },
+  {
+    "id": 2,
+    "from": "hr@company.com",
+    "subject": "Meeting",
+    "content": "Meeting besok jam 10"
+  }
+]

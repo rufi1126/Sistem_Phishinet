@@ -1,0 +1,22 @@
+[
+  {
+    "reported_by": "client",
+    "email": "rufijr67@gmail.com\r\n",
+    "status": "PENDING"
+  },
+  {
+    "reported_by": "client",
+    "email": "jarwo@gmail.com",
+    "status": "PENDING"
+  },
+  {
+    "reported_by": "client",
+    "email": "saki@gmail.com\r\n",
+    "status": "SAFE"
+  },
+  {
+    "reported_by": "client",
+    "email": "afrizal@gmail.com",
+    "status": "SAFE"
+  }
+]

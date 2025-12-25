@@ -1,0 +1,4 @@
+{
+  "whitelist": ["@company.com"],
+  "blacklist": ["@bank-secure.com"]
+}

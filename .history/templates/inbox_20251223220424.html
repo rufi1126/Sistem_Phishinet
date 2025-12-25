@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Inbox</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>User Inbox</h2>
+
+  <!-- 🔔 ALERT -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for category, message in messages %}
+      <div class="alert {{ category }}">{{ message }}</div>
+    {% endfor %}
+  {% endwith %}
+
+  <div class="card">
+    <<form method="POST">
+  <textarea name="email" placeholder="Masukkan isi email..." required></textarea>
+
+  <div class="btn-group">
+    <button formaction="/user/scan" class="btn primary" type="submit">
+      🔍 Scan Email
+    </button>
+
+    <button formaction="/user/report" class="btn danger" type="submit">
+      🚩 Laporkan Phishing
+    </button>
+
+    <a href="/logout" class="btn secondary">🚪 Logout</a>
+  </div>
+</form>
+
+  </div>
+</div>
+
+</body>
+</html>

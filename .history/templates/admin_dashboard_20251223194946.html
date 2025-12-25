@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Admin Dashboard - Laporan Phishing</h2>
+
+<table border="1" cellpadding="8">
+  <tr>
+    <th>Pelapor</th>
+    <th>Email</th>
+    <th>Status</th>
+  </tr>
+
+  {% for r in reports %}
+  <tr>
+    <td>{{ r.reported_by }}</td>
+    <td>{{ r.email }}</td>
+    <td class="{{ 'phishing' if r.status == 'PHISHING' else 'safe' }}">
+      {{ r.status }}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+</body>
+</html>

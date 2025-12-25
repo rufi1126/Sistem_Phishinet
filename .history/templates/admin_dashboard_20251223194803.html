@@ -1,0 +1,21 @@
+<h2>Admin Dashboard - Laporan Phishing</h2>
+
+<table border="1">
+<tr>
+  <th>User</th>
+  <th>Isi Email</th>
+  <th>Status</th>
+</tr>
+
+{% for r in reports %}
+<tr>
+  <td>{{ r.reported_by }}</td>
+  <td>{{ r.email }}</td>
+  <td>{{ r.status }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<td class="{{ 'phishing' if r.status == 'PHISHING' else 'safe' }}">
+  {{ r.status }}
+</td>

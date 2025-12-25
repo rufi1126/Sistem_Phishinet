@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Inbox</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>User Inbox</h2>
+
+<!-- 🔔 ALERT NOTIFIKASI -->
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="alert {{ category }}">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<form method="POST" action="/user/report">
+  <textarea name="email" placeholder="Masukkan isi email..." required></textarea><br><br>
+  <button type="submit">Laporkan Email</button>
+</form>
+
+</body>
+</html>
